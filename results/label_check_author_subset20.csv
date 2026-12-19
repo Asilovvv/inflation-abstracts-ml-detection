@@ -1,0 +1,21 @@
+row,doi,gold,ai_label_judgement,author_answer_initial,author_answer_final,author_label_judgement,agree_final
+5,10.1136/tc-2021-057232,1,ambiguous,no ML,no ML,wrong,False
+63,10.21111/fij.v3i2.2286,1,ambiguous,uses ML,unclear,ambiguous,True
+114,10.48550/arxiv.2202.13793,1,ambiguous,uses ML,uses ML,correct,False
+125,10.2139/ssrn.2722440,1,wrong,unclear,no ML,wrong,True
+168,10.3390/jrfm13120329,1,wrong,no ML,no ML,wrong,True
+184,10.1016/j.rie.2018.07.001,1,ambiguous,uses ML,uses ML,correct,False
+251,10.48550/arxiv.1401.2926,1,wrong,unclear,no ML,wrong,True
+295,10.1016/j.ijforecast.2019.08.013,1,ambiguous,no ML,no ML,wrong,False
+340,10.1111/ecin.12176,1,wrong,unclear,no ML,wrong,True
+387,10.1109/iscit.2014.7011878,0,ambiguous,no ML,no ML,correct,False
+453,10.2139/ssrn.3890555,1,ambiguous,no ML,no ML,wrong,False
+493,10.2139/ssrn.2662189,1,wrong,uses ML,no ML,wrong,True
+529,10.2139/ssrn.4397485,1,ambiguous,no ML,no ML,wrong,False
+542,10.1016/j.ijforecast.2012.12.002,1,wrong,uses ML,no ML,wrong,True
+547,10.1504/ijims.2020.107944,0,wrong,uses ML,uses ML,wrong,True
+581,10.2139/ssrn.3163872,1,wrong,unclear,no ML,wrong,True
+593,10.2139/ssrn.1005410,1,wrong,uses ML,no ML,wrong,True
+705,10.2139/ssrn.2920496,1,ambiguous,uses ML,uses ML,correct,False
+721,10.1111/rssa.12314,1,ambiguous,unclear,unclear,ambiguous,True
+1108,10.2139/ssrn.563867,1,wrong,no ML,no ML,wrong,True
