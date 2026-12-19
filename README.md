@@ -29,11 +29,13 @@ Seeds 0–9 were used during development; seeds 100–109 were used only once, f
 | `embeddings/` | SPECTER and all-mpnet-base-v2 sentence embeddings of all 1,138 abstracts (from `embed.py`) |
 | `experiments.py` | all models and protocols of the paper |
 | `stats_revision.py` | paired comparisons: Wilcoxon test, Nadeau–Bengio corrected resampled t-test, bootstrap CIs, seed ties |
+| `merge_colab.py` | adds the Colab results (SciBERT, LLM) to `results_A.json` / `results_B.json` before the statistics |
 | `embed.py` | recomputes the embeddings (needs `sentence-transformers`) |
 | `notebooks/inflation_eda.ipynb` | exploratory data analysis, cleaning, baseline models and 10-fold cross-validation of 13 classifiers |
 | `notebooks/extra_baselines_colab.ipynb` | fine-tuned SciBERT and zero-/few-shot LLM baselines (run on a GPU, e.g. Google Colab) |
 | `results/results_<protocol>[_fresh].json` | mean ± SEM of every metric and the per-seed errors |
 | `results/predictions_<protocol>[_fresh].json` | test-set row indices, true labels and predictions for every seed |
+| `results/results_colab.json` | output of the Colab notebook: SciBERT and LLM metrics, per-seed errors and predictions (seeds 0–9, protocols A and B) |
 | `results/stats_revision.json` | output of `stats_revision.py` |
 | `results/label_check_50_errors.csv` | random sample of 50 misclassified abstracts (protocol B) with a label judgement and reason |
 
@@ -44,6 +46,8 @@ pip install -r requirements.txt
 python experiments.py A              # protocol A, seeds 0-9
 python experiments.py B750           # duplicates removed, 750 training abstracts
 python experiments.py B --fresh      # protocol B, fresh seeds 100-109
+# run notebooks/extra_baselines_colab.ipynb on a GPU and put results_colab.json into results/
+python merge_colab.py                # adds SciBERT and LLM rows to protocols A and B
 python stats_revision.py             # statistical comparisons
 ```
 
@@ -54,8 +58,8 @@ Predictions for protocol A on seeds 0–9 are not stored (that run predates savi
 ## Label check
 
 The 50 errors in `results/label_check_50_errors.csv` were judged against the dataset's own label definition
-(ML: the study uses or applies machine learning or AI methods). An AI assistant proposed the judgement and reason for each abstract,
-and the first author checked them. Summary: 23 questionable labels, 10 ambiguous, 17 genuine model errors.
+(ML: the study uses or applies machine learning or AI methods). An AI assistant proposed the judgement and reason for each abstract;
+the check of these judgements by the authors is in progress. Summary: 23 questionable labels, 10 ambiguous, 17 genuine model errors.
 
 ## Licence and citation
 
