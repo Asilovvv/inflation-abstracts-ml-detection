@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below."
+title: "Detecting Machine Learning Methodology in Inflation Research Abstracts: code and results"
+authors:
+  - family-names: Asilov
+    given-names: Bektur
+    affiliation: "Computer Science Department, Faculty of Engineering and Informatics, Ala-Too International University"
+    orcid: "https://orcid.org/0009-0003-6687-3496"
+  - family-names: Gaso
+    given-names: Mekia Shigute
+    affiliation: "Computer Science Department, Faculty of Engineering and Informatics, Ala-Too International University"
+    orcid: "https://orcid.org/0009-0000-1748-4927"
+license: MIT
+repository-code: "https://github.com/Asilovvv/inflation-abstracts-ml-detection"
+date-released: 2026-12-19
+version: 1.0.0
