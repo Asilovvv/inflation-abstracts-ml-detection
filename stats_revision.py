@@ -51,7 +51,7 @@ def compare(tag):
             w = float("nan")
         t, p_nb = nadeau_bengio(d, r["n_train"], r["n_test"])
         row = dict(diff_pp=round(100 * d.mean(), 2), wins=int((d > 0).sum()), losses=int((d < 0).sum()), ties=ties,
-                   wilcoxon_p=round(w, 4), nb_t=round(t, 2), nb_p=round(p_nb, 4))
+                   wilcoxon_p=round(w, 6), nb_t=round(t, 2), nb_p=round(p_nb, 6))
         if REF in preds and name in preds:
             lo, hi = bootstrap_ci(preds[REF], preds[name])
             row["boot_ci_pp"] = [round(100 * lo, 2), round(100 * hi, 2)]
