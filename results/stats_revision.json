@@ -1,0 +1,925 @@
+{
+ "A": {
+  "Decision Tree": {
+   "diff_pp": 12.21,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 10.4,
+   "nb_p": 0.0
+  },
+  "AdaBoost (decision stumps)": {
+   "diff_pp": 3.54,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.73,
+   "nb_p": 0.0011
+  },
+  "Complement Naive Bayes": {
+   "diff_pp": 3.93,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.47,
+   "nb_p": 0.0015
+  },
+  "Random Forest": {
+   "diff_pp": 2.46,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.13,
+   "nb_p": 0.0025
+  },
+  "Logistic Regression (words)": {
+   "diff_pp": 3.05,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.94,
+   "nb_p": 0.0008
+  },
+  "Linear SVM (words)": {
+   "diff_pp": 3.16,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 5.12,
+   "nb_p": 0.0006
+  },
+  "Linear SVM (words + characters)": {
+   "diff_pp": 3.19,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.34,
+   "nb_p": 0.0019
+  },
+  "NB-SVM (Wang & Manning)": {
+   "diff_pp": 0.56,
+   "wins": 6,
+   "losses": 2,
+   "ties": 2,
+   "wilcoxon_p": 0.0469,
+   "nb_t": 1.0,
+   "nb_p": 0.3441
+  },
+  "SPECTER embeddings + LR": {
+   "diff_pp": 5.82,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.69,
+   "nb_p": 0.0011
+  },
+  "MPNet embeddings + LR": {
+   "diff_pp": 2.04,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 1.48,
+   "nb_p": 0.1736
+  },
+  "Ensemble (words+chars LR, NB-SVM, SPECTER LR)": {
+   "diff_pp": 0.35,
+   "wins": 5,
+   "losses": 2,
+   "ties": 3,
+   "wilcoxon_p": 0.4062,
+   "nb_t": 0.45,
+   "nb_p": 0.6609
+  },
+  "Linear SVM (words) + CV threshold": {
+   "diff_pp": 2.98,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 6.89,
+   "nb_p": 0.0001
+  },
+  "Logistic Regression (words) + CV threshold": {
+   "diff_pp": 2.74,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.24,
+   "nb_p": 0.0022
+  },
+  "NB-SVM + CV threshold": {
+   "diff_pp": 1.05,
+   "wins": 8,
+   "losses": 0,
+   "ties": 2,
+   "wilcoxon_p": 0.0078,
+   "nb_t": 1.33,
+   "nb_p": 0.2175
+  },
+  "MPNet embeddings + LR + CV threshold": {
+   "diff_pp": 0.84,
+   "wins": 7,
+   "losses": 2,
+   "ties": 1,
+   "wilcoxon_p": 0.1367,
+   "nb_t": 0.76,
+   "nb_p": 0.4678
+  }
+ },
+ "B": {
+  "Decision Tree": {
+   "diff_pp": 8.76,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 3.9,
+   "nb_p": 0.0036
+  },
+  "AdaBoost (decision stumps)": {
+   "diff_pp": 3.97,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.26,
+   "nb_p": 0.0021
+  },
+  "Complement Naive Bayes": {
+   "diff_pp": 4.79,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 7.03,
+   "nb_p": 0.0001
+  },
+  "Random Forest": {
+   "diff_pp": 2.44,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 5.84,
+   "nb_p": 0.0002
+  },
+  "Logistic Regression (words)": {
+   "diff_pp": 3.16,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.4,
+   "nb_p": 0.0017
+  },
+  "Linear SVM (words)": {
+   "diff_pp": 2.77,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 5.27,
+   "nb_p": 0.0005
+  },
+  "Linear SVM (words + characters)": {
+   "diff_pp": 2.41,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 3.17,
+   "nb_p": 0.0114
+  },
+  "NB-SVM (Wang & Manning)": {
+   "diff_pp": 1.92,
+   "wins": 9,
+   "losses": 0,
+   "ties": 1,
+   "wilcoxon_p": 0.0039,
+   "nb_t": 2.51,
+   "nb_p": 0.0335,
+   "boot_ci_pp": [
+    1.24,
+    2.62
+   ]
+  },
+  "SPECTER embeddings + LR": {
+   "diff_pp": 5.04,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 6.74,
+   "nb_p": 0.0001
+  },
+  "MPNet embeddings + LR": {
+   "diff_pp": 1.88,
+   "wins": 9,
+   "losses": 0,
+   "ties": 1,
+   "wilcoxon_p": 0.0039,
+   "nb_t": 1.64,
+   "nb_p": 0.1354
+  },
+  "Ensemble (words+chars LR, NB-SVM, SPECTER LR)": {
+   "diff_pp": 0.71,
+   "wins": 8,
+   "losses": 0,
+   "ties": 2,
+   "wilcoxon_p": 0.0078,
+   "nb_t": 1.48,
+   "nb_p": 0.1742
+  },
+  "Linear SVM (words) + CV threshold": {
+   "diff_pp": 2.7,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.32,
+   "nb_p": 0.0019
+  },
+  "Logistic Regression (words) + CV threshold": {
+   "diff_pp": 2.66,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 3.67,
+   "nb_p": 0.0051
+  },
+  "NB-SVM + CV threshold": {
+   "diff_pp": 1.84,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 3.08,
+   "nb_p": 0.0132
+  },
+  "MPNet embeddings + LR + CV threshold": {
+   "diff_pp": 0.92,
+   "wins": 7,
+   "losses": 1,
+   "ties": 2,
+   "wilcoxon_p": 0.0781,
+   "nb_t": 0.95,
+   "nb_p": 0.3691
+  }
+ },
+ "B750": {
+  "Decision Tree": {
+   "diff_pp": 8.79,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.32,
+   "nb_p": 0.0019,
+   "boot_ci_pp": [
+    7.48,
+    10.07
+   ]
+  },
+  "AdaBoost (decision stumps)": {
+   "diff_pp": 3.44,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.06,
+   "nb_p": 0.0029,
+   "boot_ci_pp": [
+    2.55,
+    4.36
+   ]
+  },
+  "Complement Naive Bayes": {
+   "diff_pp": 4.11,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 3.86,
+   "nb_p": 0.0038,
+   "boot_ci_pp": [
+    3.26,
+    5.0
+   ]
+  },
+  "Random Forest": {
+   "diff_pp": 2.45,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 2.93,
+   "nb_p": 0.0167,
+   "boot_ci_pp": [
+    1.67,
+    3.23
+   ]
+  },
+  "Logistic Regression (words)": {
+   "diff_pp": 3.44,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 3.33,
+   "nb_p": 0.0088,
+   "boot_ci_pp": [
+    2.7,
+    4.22
+   ]
+  },
+  "Linear SVM (words)": {
+   "diff_pp": 3.01,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 2.46,
+   "nb_p": 0.0359,
+   "boot_ci_pp": [
+    2.23,
+    3.79
+   ]
+  },
+  "Linear SVM (words + characters)": {
+   "diff_pp": 2.13,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 2.29,
+   "nb_p": 0.0477,
+   "boot_ci_pp": [
+    1.42,
+    2.87
+   ]
+  },
+  "NB-SVM (Wang & Manning)": {
+   "diff_pp": 1.45,
+   "wins": 8,
+   "losses": 2,
+   "ties": 0,
+   "wilcoxon_p": 0.0098,
+   "nb_t": 1.76,
+   "nb_p": 0.1127,
+   "boot_ci_pp": [
+    0.78,
+    2.16
+   ]
+  },
+  "SPECTER embeddings + LR": {
+   "diff_pp": 5.07,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.35,
+   "nb_p": 0.0018,
+   "boot_ci_pp": [
+    3.97,
+    6.17
+   ]
+  },
+  "MPNet embeddings + LR": {
+   "diff_pp": 1.27,
+   "wins": 8,
+   "losses": 1,
+   "ties": 1,
+   "wilcoxon_p": 0.0156,
+   "nb_t": 1.21,
+   "nb_p": 0.2569,
+   "boot_ci_pp": [
+    0.43,
+    2.16
+   ]
+  },
+  "Ensemble (words+chars LR, NB-SVM, SPECTER LR)": {
+   "diff_pp": 0.64,
+   "wins": 6,
+   "losses": 1,
+   "ties": 3,
+   "wilcoxon_p": 0.0312,
+   "nb_t": 1.32,
+   "nb_p": 0.221,
+   "boot_ci_pp": [
+    0.18,
+    1.1
+   ]
+  },
+  "Linear SVM (words) + CV threshold": {
+   "diff_pp": 2.66,
+   "wins": 9,
+   "losses": 0,
+   "ties": 1,
+   "wilcoxon_p": 0.0039,
+   "nb_t": 2.39,
+   "nb_p": 0.0406,
+   "boot_ci_pp": [
+    1.91,
+    3.44
+   ]
+  },
+  "Logistic Regression (words) + CV threshold": {
+   "diff_pp": 2.94,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 2.78,
+   "nb_p": 0.0213,
+   "boot_ci_pp": [
+    2.16,
+    3.72
+   ]
+  },
+  "NB-SVM + CV threshold": {
+   "diff_pp": 1.38,
+   "wins": 8,
+   "losses": 2,
+   "ties": 0,
+   "wilcoxon_p": 0.0195,
+   "nb_t": 1.42,
+   "nb_p": 0.1894,
+   "boot_ci_pp": [
+    0.67,
+    2.09
+   ]
+  },
+  "MPNet embeddings + LR + CV threshold": {
+   "diff_pp": 0.46,
+   "wins": 6,
+   "losses": 4,
+   "ties": 0,
+   "wilcoxon_p": 0.3887,
+   "nb_t": 0.44,
+   "nb_p": 0.6711,
+   "boot_ci_pp": [
+    -0.18,
+    1.13
+   ]
+  }
+ },
+ "A_fresh": {
+  "Decision Tree": {
+   "diff_pp": 11.12,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 6.13,
+   "nb_p": 0.0002,
+   "boot_ci_pp": [
+    9.75,
+    12.49
+   ]
+  },
+  "AdaBoost (decision stumps)": {
+   "diff_pp": 4.04,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 3.86,
+   "nb_p": 0.0039,
+   "boot_ci_pp": [
+    3.09,
+    5.02
+   ]
+  },
+  "Complement Naive Bayes": {
+   "diff_pp": 3.69,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 3.24,
+   "nb_p": 0.0101,
+   "boot_ci_pp": [
+    2.84,
+    4.53
+   ]
+  },
+  "Random Forest": {
+   "diff_pp": 2.49,
+   "wins": 9,
+   "losses": 0,
+   "ties": 1,
+   "wilcoxon_p": 0.0039,
+   "nb_t": 2.41,
+   "nb_p": 0.0392,
+   "boot_ci_pp": [
+    1.68,
+    3.3
+   ]
+  },
+  "Logistic Regression (words)": {
+   "diff_pp": 2.67,
+   "wins": 9,
+   "losses": 0,
+   "ties": 1,
+   "wilcoxon_p": 0.0039,
+   "nb_t": 2.46,
+   "nb_p": 0.0359,
+   "boot_ci_pp": [
+    1.93,
+    3.4
+   ]
+  },
+  "Linear SVM (words)": {
+   "diff_pp": 2.46,
+   "wins": 9,
+   "losses": 0,
+   "ties": 1,
+   "wilcoxon_p": 0.0039,
+   "nb_t": 2.07,
+   "nb_p": 0.0681,
+   "boot_ci_pp": [
+    1.72,
+    3.23
+   ]
+  },
+  "Linear SVM (words + characters)": {
+   "diff_pp": 2.14,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 2.87,
+   "nb_p": 0.0184,
+   "boot_ci_pp": [
+    1.4,
+    2.91
+   ]
+  },
+  "NB-SVM (Wang & Manning)": {
+   "diff_pp": 1.61,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 2.41,
+   "nb_p": 0.0395,
+   "boot_ci_pp": [
+    0.88,
+    2.39
+   ]
+  },
+  "SPECTER embeddings + LR": {
+   "diff_pp": 6.21,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.67,
+   "nb_p": 0.0012,
+   "boot_ci_pp": [
+    5.05,
+    7.37
+   ]
+  },
+  "MPNet embeddings + LR": {
+   "diff_pp": 2.53,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 2.55,
+   "nb_p": 0.0313,
+   "boot_ci_pp": [
+    1.65,
+    3.37
+   ]
+  },
+  "Ensemble (words+chars LR, NB-SVM, SPECTER LR)": {
+   "diff_pp": 0.24,
+   "wins": 4,
+   "losses": 4,
+   "ties": 2,
+   "wilcoxon_p": 0.4844,
+   "nb_t": 0.34,
+   "nb_p": 0.7408,
+   "boot_ci_pp": [
+    -0.21,
+    0.74
+   ]
+  },
+  "Linear SVM (words) + CV threshold": {
+   "diff_pp": 2.24,
+   "wins": 9,
+   "losses": 0,
+   "ties": 1,
+   "wilcoxon_p": 0.0039,
+   "nb_t": 1.87,
+   "nb_p": 0.0947,
+   "boot_ci_pp": [
+    1.54,
+    2.98
+   ]
+  },
+  "Logistic Regression (words) + CV threshold": {
+   "diff_pp": 2.18,
+   "wins": 9,
+   "losses": 0,
+   "ties": 1,
+   "wilcoxon_p": 0.0039,
+   "nb_t": 1.94,
+   "nb_p": 0.0842,
+   "boot_ci_pp": [
+    1.47,
+    2.91
+   ]
+  },
+  "NB-SVM + CV threshold": {
+   "diff_pp": 1.16,
+   "wins": 7,
+   "losses": 2,
+   "ties": 1,
+   "wilcoxon_p": 0.0312,
+   "nb_t": 1.22,
+   "nb_p": 0.2518,
+   "boot_ci_pp": [
+    0.46,
+    1.86
+   ]
+  },
+  "MPNet embeddings + LR + CV threshold": {
+   "diff_pp": 0.88,
+   "wins": 8,
+   "losses": 2,
+   "ties": 0,
+   "wilcoxon_p": 0.0176,
+   "nb_t": 1.37,
+   "nb_p": 0.2039,
+   "boot_ci_pp": [
+    0.21,
+    1.54
+   ]
+  }
+ },
+ "B_fresh": {
+  "Decision Tree": {
+   "diff_pp": 9.93,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 6.61,
+   "nb_p": 0.0001,
+   "boot_ci_pp": [
+    8.62,
+    11.35
+   ]
+  },
+  "AdaBoost (decision stumps)": {
+   "diff_pp": 3.79,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.4,
+   "nb_p": 0.0017,
+   "boot_ci_pp": [
+    2.87,
+    4.75
+   ]
+  },
+  "Complement Naive Bayes": {
+   "diff_pp": 4.58,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 4.84,
+   "nb_p": 0.0009,
+   "boot_ci_pp": [
+    3.69,
+    5.5
+   ]
+  },
+  "Random Forest": {
+   "diff_pp": 2.06,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 3.03,
+   "nb_p": 0.0142,
+   "boot_ci_pp": [
+    1.31,
+    2.84
+   ]
+  },
+  "Logistic Regression (words)": {
+   "diff_pp": 2.73,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 3.25,
+   "nb_p": 0.0099,
+   "boot_ci_pp": [
+    1.99,
+    3.51
+   ]
+  },
+  "Linear SVM (words)": {
+   "diff_pp": 2.41,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 2.28,
+   "nb_p": 0.0482,
+   "boot_ci_pp": [
+    1.67,
+    3.19
+   ]
+  },
+  "Linear SVM (words + characters)": {
+   "diff_pp": 2.24,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 2.28,
+   "nb_p": 0.0486,
+   "boot_ci_pp": [
+    1.52,
+    2.98
+   ]
+  },
+  "NB-SVM (Wang & Manning)": {
+   "diff_pp": 1.1,
+   "wins": 7,
+   "losses": 2,
+   "ties": 1,
+   "wilcoxon_p": 0.0742,
+   "nb_t": 1.01,
+   "nb_p": 0.3367,
+   "boot_ci_pp": [
+    0.39,
+    1.84
+   ]
+  },
+  "SPECTER embeddings + LR": {
+   "diff_pp": 5.82,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 10.69,
+   "nb_p": 0.0,
+   "boot_ci_pp": [
+    4.68,
+    6.95
+   ]
+  },
+  "MPNet embeddings + LR": {
+   "diff_pp": 2.56,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 3.68,
+   "nb_p": 0.0051,
+   "boot_ci_pp": [
+    1.7,
+    3.41
+   ]
+  },
+  "Ensemble (words+chars LR, NB-SVM, SPECTER LR)": {
+   "diff_pp": 0.5,
+   "wins": 7,
+   "losses": 2,
+   "ties": 1,
+   "wilcoxon_p": 0.082,
+   "nb_t": 0.96,
+   "nb_p": 0.3644,
+   "boot_ci_pp": [
+    -0.0,
+    1.03
+   ]
+  },
+  "Linear SVM (words) + CV threshold": {
+   "diff_pp": 2.31,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 2.23,
+   "nb_p": 0.053,
+   "boot_ci_pp": [
+    1.56,
+    3.09
+   ]
+  },
+  "Logistic Regression (words) + CV threshold": {
+   "diff_pp": 2.06,
+   "wins": 10,
+   "losses": 0,
+   "ties": 0,
+   "wilcoxon_p": 0.002,
+   "nb_t": 2.45,
+   "nb_p": 0.0365,
+   "boot_ci_pp": [
+    1.35,
+    2.8
+   ]
+  },
+  "NB-SVM + CV threshold": {
+   "diff_pp": 1.07,
+   "wins": 7,
+   "losses": 3,
+   "ties": 0,
+   "wilcoxon_p": 0.0645,
+   "nb_t": 1.03,
+   "nb_p": 0.3301,
+   "boot_ci_pp": [
+    0.35,
+    1.84
+   ]
+  },
+  "MPNet embeddings + LR + CV threshold": {
+   "diff_pp": 0.89,
+   "wins": 7,
+   "losses": 3,
+   "ties": 0,
+   "wilcoxon_p": 0.0527,
+   "nb_t": 1.19,
+   "nb_p": 0.2629,
+   "boot_ci_pp": [
+    0.25,
+    1.52
+   ]
+  }
+ },
+ "B750_fresh": {
+  "NB-SVM (Wang & Manning)": {
+   "diff_pp": 1.24,
+   "wins": 8,
+   "losses": 1,
+   "ties": 1,
+   "wilcoxon_p": 0.0391,
+   "nb_t": 1.24,
+   "nb_p": 0.2463,
+   "boot_ci_pp": [
+    0.57,
+    1.95
+   ]
+  },
+  "MPNet embeddings + LR + CV threshold": {
+   "diff_pp": 0.68,
+   "wins": 6,
+   "losses": 2,
+   "ties": 2,
+   "wilcoxon_p": 0.1484,
+   "nb_t": 0.78,
+   "nb_p": 0.4572,
+   "boot_ci_pp": [
+    0.04,
+    1.35
+   ]
+  },
+  "NB-SVM + CV threshold": {
+   "diff_pp": 0.68,
+   "wins": 8,
+   "losses": 2,
+   "ties": 0,
+   "wilcoxon_p": 0.1582,
+   "nb_t": 0.87,
+   "nb_p": 0.4086,
+   "boot_ci_pp": [
+    0.04,
+    1.31
+   ]
+  },
+  "Ensemble (words+chars LR, NB-SVM, SPECTER LR)": {
+   "diff_pp": 0.64,
+   "wins": 6,
+   "losses": 3,
+   "ties": 1,
+   "wilcoxon_p": 0.0859,
+   "nb_t": 0.95,
+   "nb_p": 0.3658,
+   "boot_ci_pp": [
+    0.18,
+    1.1
+   ]
+  }
+ }
+}
