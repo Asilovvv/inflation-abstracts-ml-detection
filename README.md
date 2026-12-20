@@ -29,6 +29,8 @@ Seeds 0–9 were used during development; seeds 100–109 were used only once, f
 | `embeddings/` | SPECTER and all-mpnet-base-v2 sentence embeddings of all 1,138 abstracts (from `embed.py`) |
 | `experiments.py` | all models and protocols of the paper |
 | `stats_revision.py` | paired comparisons: Wilcoxon test, Nadeau–Bengio corrected resampled t-test, bootstrap CIs, seed ties |
+| `screening_and_objective.py` | tuned ensemble at a 95%-recall operating point for literature screening, and with member hyperparameters tuned for accuracy instead of F1 (`results/results_screening.json`) |
+| `crossref/fetch_years.py`, `crossref/analyse_years.py` | publication years for the DOIs from Crossref/DataCite (`crossref/doi_metadata.csv`) and the adoption analysis and publisher chi-square (`crossref/rq1_years.json`) |
 | `merge_colab.py` | adds the Colab results (SciBERT, LLM) to `results_A.json` / `results_B.json` before the statistics |
 | `embed.py` | recomputes the embeddings (needs `sentence-transformers`) |
 | `notebooks/inflation_eda.ipynb` | exploratory data analysis, cleaning, baseline models and 10-fold cross-validation of 13 classifiers |
