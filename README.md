@@ -37,6 +37,7 @@ Seeds 0–9 were used during development; seeds 100–109 were used only once, f
 | `results/predictions_<protocol>[_fresh].json` | test-set row indices, true labels and predictions for every seed |
 | `results/results_colab.json` | output of the Colab notebook: SciBERT and LLM metrics, per-seed errors and predictions (seeds 0–9, protocols A and B) |
 | `results/stats_revision.json` | output of `stats_revision.py` |
+| `results/label_check_author_subset20.csv` | the first author's blind check of 20 of these cases, initial and final answers |
 | `results/label_check_50_errors.csv` | random sample of 50 misclassified abstracts (protocol B) with a label judgement and reason |
 
 ## Reproduce
@@ -58,8 +59,14 @@ Predictions for protocol A on seeds 0–9 are not stored (that run predates savi
 ## Label check
 
 The 50 errors in `results/label_check_50_errors.csv` were judged against the dataset's own label definition
-(ML: the study uses or applies machine learning or AI methods). An AI assistant proposed the judgement and reason for each abstract;
-the check of these judgements by the authors is in progress. Summary: 23 questionable labels, 10 ambiguous, 17 genuine model errors.
+(ML: the study uses or applies machine learning or AI methods). An AI assistant proposed the judgement and reason for each abstract. Summary: 23 questionable labels, 10 ambiguous, 17 genuine model errors.
+The first author then judged a subset of 20 (all 10 ambiguous and 10 of the 23 questionable cases) from the abstract text alone,
+without seeing the label or the AI judgement (`results/label_check_author_subset20.csv`, initial and final answers). Initial agreement was 4 of 20;
+after the disagreements were discussed and 8 answers revised, the author confirmed all 10 questionable labels and judged the 10 ambiguous cases
+as 4 questionable, 4 correct and 2 ambiguous.
+These judgements are preliminary: the subset covers only cases the AI flagged, the initial agreement (4 of 20) was below chance,
+answers were revised after discussion, and the 17 cases judged genuine model errors were not checked by a person.
+A blind, independent judgement of all 50 errors by at least two people is needed before the label-noise estimate can be relied on.
 
 ## Licence and citation
 
